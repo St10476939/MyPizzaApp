@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/radioGroup"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <Button
+        android:id="@+id/btnCompute"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="11dp"
+        android:layout_marginEnd="177dp"
+        android:layout_marginBottom="188dp"
+        android:text="Compute"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/btnClear"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <Button
+        android:id="@+id/btnClear"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="177dp"
+        android:layout_marginTop="494dp"
+        android:layout_marginBottom="189dp"
+        android:text="Clear"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/btnCompute"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/txtTotal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="174dp"
+        android:layout_marginEnd="179dp"
+        android:layout_marginBottom="264dp"
+        android:text="TextView"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <RadioButton
+        android:id="@+id/rbSmall"
+        android:layout_width="139dp"
+        android:layout_height="54dp"
+        android:layout_marginStart="104dp"
+        android:layout_marginTop="80dp"
+        android:text="Small"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <RadioButton
+        android:id="@+id/rbMedium"
+        android:layout_width="143dp"
+        android:layout_height="56dp"
+        android:layout_marginStart="134dp"
+        android:layout_marginEnd="192dp"
+        android:layout_marginBottom="32dp"
+        android:text="Medium"
+        app:layout_constraintBottom_toTopOf="@+id/rbLarge"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <RadioButton
+        android:id="@+id/rbLarge"
+        android:layout_width="150dp"
+        android:layout_height="52dp"
+        android:layout_marginStart="133dp"
+        android:layout_marginEnd="209dp"
+        android:layout_marginBottom="160dp"
+        android:text="Large"
+        app:layout_constraintBottom_toTopOf="@+id/txtTotal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.358"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <CheckBox
+        android:id="@+id/cbOlive"
+        android:layout_width="125dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="128dp"
+        android:layout_marginBottom="108dp"
+        android:text="Olives"
+        app:layout_constraintBottom_toTopOf="@+id/btnClear"
+        app:layout_constraintStart_toEndOf="@+id/cbCheese" />
+
+    <CheckBox
+        android:id="@+id/cbCheese"
+        android:layout_width="116dp"
+        android:layout_height="53dp"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="195dp"
+        android:layout_marginBottom="106dp"
+        android:text="Cheese"
+        app:layout_constraintBottom_toTopOf="@+id/btnCompute"
+        app:layout_constraintEnd_toStartOf="@+id/cbOlive"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <RadioGroup
+        android:layout_width="55dp"
+        android:layout_height="112dp"
+        android:layout_marginStart="97dp"
+        android:layout_marginEnd="40dp"
+        android:layout_marginBottom="90dp"
+        app:layout_constraintBottom_toTopOf="@+id/cbOlive"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/rbMedium" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
